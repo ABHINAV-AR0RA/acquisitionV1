@@ -38,6 +38,7 @@
   "homepage": "https://github.com/ABHINAV-AR0RA/acquisitions#readme",
   "dependencies": {
     "@neondatabase/serverless": "^1.2.2",
+    "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
@@ -46,7 +47,8 @@
     "helmet": "^9.0.0",
     "jsonwebtoken": "^9.0.3",
     "morgan": "^1.12.1",
-    "winston": "^3.19.0"
+    "winston": "^3.19.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
